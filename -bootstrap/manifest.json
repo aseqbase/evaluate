@@ -1,0 +1,10 @@
+{
+    "Image":"plugin",
+    "Name":"Evaluate",
+    "Description":"To add Evaluate libraries",
+    "Access": 900000000,
+    "Reference": "aseqbase/evaluate",
+    "PreInstalls": [],
+    "PostInstalls": [],
+    "MetaData":[]
+}
