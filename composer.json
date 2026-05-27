@@ -1,5 +1,5 @@
 {
-    "name":"Evaluate",
+    "name":"aseqbase/evaluate",
     "description":"To add Evaluate libraries",
     "type": "package",
     "license": "GPL-3.0-only",
